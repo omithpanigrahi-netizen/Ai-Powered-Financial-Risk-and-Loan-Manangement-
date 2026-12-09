@@ -1,0 +1,4 @@
+.dashboard { padding: 20px; font-family: Arial, sans-serif; }
+.cards { display: flex; gap: 15px; margin: 20px 0; }
+.card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; min-width: 150px; }
+button { margin-right: 10px; padding: 10px 15px; cursor: pointer; }
