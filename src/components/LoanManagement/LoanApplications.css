@@ -1,0 +1,525 @@
+/* 
+.loan-page {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  color: #30205c;
+}
+
+.loan-page-header {
+  margin-bottom: 25px;
+}
+
+.loan-page-header h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.loan-page-header p {
+  color: #777;
+  font-size: 14px;
+}
+
+.loan-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.loan-summary-card {
+  background: white;
+  padding: 22px;
+  border: 1px solid #e8e3f1;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(48, 32, 92, 0.05);
+}
+
+.loan-summary-card span {
+  color: #777;
+  font-size: 14px;
+}
+
+.loan-summary-card h2 {
+  font-size: 28px;
+  margin-top: 12px;
+  color: #6346a5;
+}
+
+.loan-table-section {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #e8e3f1;
+}
+
+.loan-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.loan-table-header h2 {
+  font-size: 20px;
+}
+
+.loan-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.loan-filters input,
+.loan-filters select {
+  padding: 11px;
+  border: 1px solid #ddd6eb;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+}
+
+.loan-filters input {
+  min-width: 230px;
+}
+
+.loan-filters input:focus,
+.loan-filters select:focus {
+  border-color: #6346a5;
+}
+
+.loan-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.loan-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.loan-table th,
+.loan-table td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid #eeeaf4;
+  font-size: 13px;
+}
+
+.loan-table th {
+  background: #f7f5fb;
+  color: #51416e;
+  font-weight: 600;
+}
+
+.loan-table td {
+  color: #555;
+}
+
+.loan-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.loan-status.pending {
+  background: #fff3d9;
+  color: #a36b00;
+}
+
+.loan-status.approved {
+  background: #e4f5e9;
+  color: #287a43;
+}
+
+.loan-status.rejected {
+  background: #fde8e8;
+  color: #bd3838;
+}
+
+.loan-view-button,
+.loan-approve-button,
+.loan-reject-button {
+  border: none;
+  border-radius: 6px;
+  padding: 9px 13px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.loan-view-button {
+  background: #eee9f8;
+  color: #6346a5;
+}
+
+.loan-view-button:hover {
+  background: #ded3f1;
+}
+
+.loan-empty {
+  text-align: center !important;
+  padding: 30px !important;
+  color: #888 !important;
+}
+
+.loan-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 20, 50, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.loan-modal {
+  background: white;
+  width: 100%;
+  max-width: 480px;
+  padding: 28px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.loan-modal h2 {
+  margin-bottom: 22px;
+  color: #30205c;
+}
+
+.loan-modal-close {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  border: none;
+  background: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #777;
+}
+
+.loan-detail-list p {
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: #555;
+}
+
+.loan-modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.loan-approve-button {
+  background: #287a43;
+  color: white;
+}
+
+.loan-reject-button {
+  background: #bd3838;
+  color: white;
+}
+
+.loan-approve-button:hover {
+  background: #206337;
+}
+
+.loan-reject-button:hover {
+  background: #a52d2d;
+}
+
+@media (max-width: 900px) {
+  .loan-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .loan-page {
+    padding: 15px;
+  }
+
+  .loan-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .loan-filters {
+    width: 100%;
+  }
+
+  .loan-filters input,
+  .loan-filters select {
+    width: 100%;
+  }
+} */
+
+
+.loan-page {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  color: #202020;
+  background: #FFFDF1;
+  min-height: 100%;
+}
+
+.loan-page-header {
+  margin-bottom: 25px;
+}
+
+.loan-page-header h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+  color: #202020;
+}
+
+.loan-page-header p {
+  color: #666;
+  font-size: 14px;
+}
+
+.loan-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.loan-summary-card {
+  background: #FFFFFF;
+  padding: 22px;
+  border: 1px solid #E8E8DC;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(50, 70, 40, 0.05);
+}
+
+.loan-summary-card span {
+  color: #666;
+  font-size: 14px;
+}
+
+.loan-summary-card h2 {
+  font-size: 28px;
+  margin-top: 12px;
+  color: #59C749;
+}
+
+.loan-table-section {
+  background: #FFFFFF;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #E8E8DC;
+}
+
+.loan-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.loan-table-header h2 {
+  font-size: 20px;
+  color: #202020;
+}
+
+.loan-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.loan-filters input,
+.loan-filters select {
+  padding: 11px;
+  border: 1px solid #DADACD;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+  background: #FFFFFF;
+  color: #202020;
+}
+
+.loan-filters input {
+  min-width: 230px;
+}
+
+.loan-filters input:focus,
+.loan-filters select:focus {
+  border-color: #59C749;
+  box-shadow: 0 0 0 2px rgba(89, 199, 73, 0.15);
+}
+
+.loan-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.loan-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.loan-table th,
+.loan-table td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid #EEEEDF;
+  font-size: 13px;
+}
+
+.loan-table th {
+  background: #F5F8EF;
+  color: #303D2C;
+  font-weight: 600;
+}
+
+.loan-table td {
+  color: #555;
+}
+
+.loan-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.loan-status.pending {
+  background: #FFF3D9;
+  color: #A36B00;
+}
+
+.loan-status.approved {
+  background: #E5F5E0;
+  color: #287A27;
+}
+
+.loan-status.rejected {
+  background: #FDE8E8;
+  color: #BD3838;
+}
+
+.loan-view-button,
+.loan-approve-button,
+.loan-reject-button {
+  border: none;
+  border-radius: 6px;
+  padding: 9px 13px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.loan-view-button {
+  background: #EAF6E6;
+  color: #328B28;
+}
+
+.loan-view-button:hover {
+  background: #D7EFCF;
+}
+
+.loan-empty {
+  text-align: center !important;
+  padding: 30px !important;
+  color: #888 !important;
+}
+
+.loan-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(25, 35, 20, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.loan-modal {
+  background: #FFFFFF;
+  width: 100%;
+  max-width: 480px;
+  padding: 28px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.loan-modal h2 {
+  margin-bottom: 22px;
+  color: #202020;
+}
+
+.loan-modal-close {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  border: none;
+  background: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #777;
+}
+
+.loan-detail-list p {
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: #555;
+}
+
+.loan-modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.loan-approve-button {
+  background: #59C749;
+  color: #FFFFFF;
+}
+
+.loan-reject-button {
+  background: #BD3838;
+  color: #FFFFFF;
+}
+
+.loan-approve-button:hover {
+  background: #43A934;
+}
+
+.loan-reject-button:hover {
+  background: #A52D2D;
+}
+
+@media (max-width: 900px) {
+  .loan-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .loan-page {
+    padding: 15px;
+  }
+
+  .loan-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .loan-filters {
+    width: 100%;
+  }
+
+  .loan-filters input,
+  .loan-filters select {
+    width: 100%;
+  }
+}

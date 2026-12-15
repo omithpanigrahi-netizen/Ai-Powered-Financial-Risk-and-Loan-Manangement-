@@ -1,0 +1,546 @@
+/* 
+.credit-page {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  color: #30205c;
+}
+
+.credit-heading {
+  margin-bottom: 25px;
+}
+
+.credit-heading h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.credit-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.credit-selector {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e8e3f1;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.credit-selector label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.credit-selector select {
+  padding: 11px 15px;
+  border: 1px solid #ddd6eb;
+  border-radius: 7px;
+  min-width: 260px;
+  outline: none;
+  font-size: 14px;
+}
+
+.credit-selector select:focus {
+  border-color: #6346a5;
+}
+
+.credit-profile {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #e8e3f1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.credit-profile h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.credit-profile p {
+  color: #777;
+  font-size: 13px;
+}
+
+.credit-score {
+  background: #f4f0fb;
+  padding: 18px 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 150px;
+}
+
+.credit-score span {
+  font-size: 13px;
+  color: #777;
+}
+
+.credit-score strong {
+  font-size: 34px;
+  color: #6346a5;
+  margin: 7px 0;
+}
+
+.credit-score small {
+  font-weight: 600;
+  color: #6346a5;
+}
+
+.credit-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.credit-card {
+  background: white;
+  border: 1px solid #e8e3f1;
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 0 2px 8px rgba(48, 32, 92, 0.05);
+}
+
+.credit-card span {
+  font-size: 13px;
+  color: #777;
+}
+
+.credit-card h2 {
+  font-size: 21px;
+  color: #6346a5;
+  margin-top: 13px;
+}
+
+.credit-analysis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.credit-analysis-card {
+  background: white;
+  border: 1px solid #e8e3f1;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.credit-analysis-card h3 {
+  font-size: 18px;
+  margin-bottom: 22px;
+}
+
+.credit-analysis-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eeeaf4;
+  font-size: 14px;
+}
+
+.credit-analysis-row span {
+  color: #777;
+}
+
+.risk-low {
+  color: #287a43;
+}
+
+.risk-medium {
+  color: #a36b00;
+}
+
+.risk-high {
+  color: #bd3838;
+}
+
+.credit-disclaimer {
+  margin-top: 18px;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.repayment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.repayment-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.repayment-table th,
+.repayment-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #eeeaf4;
+  text-align: left;
+  font-size: 13px;
+}
+
+.repayment-table th {
+  background: #f7f5fb;
+  color: #51416e;
+}
+
+.repayment-table td {
+  color: #555;
+}
+
+.repayment-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.repayment-status.paid {
+  background: #e4f5e9;
+  color: #287a43;
+}
+
+.repayment-status.late {
+  background: #fff3d9;
+  color: #a36b00;
+}
+
+.repayment-status.missed {
+  background: #fde8e8;
+  color: #bd3838;
+}
+
+@media (max-width: 1000px) {
+  .credit-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .credit-analysis {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .credit-page {
+    padding: 15px;
+  }
+
+  .credit-selector,
+  .credit-profile {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .credit-selector select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .credit-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .credit-profile {
+    gap: 15px;
+  }
+
+  .credit-score {
+    width: 100%;
+  }
+
+  .credit-analysis-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+} */
+
+
+
+.credit-page {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  color: #202020;
+  background: #FFFDF1;
+  min-height: 100%;
+}
+
+.credit-heading {
+  margin-bottom: 25px;
+}
+
+.credit-heading h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+  color: #202020;
+}
+
+.credit-heading p {
+  color: #666;
+  font-size: 14px;
+}
+
+.credit-selector {
+  background: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #E8E8DC;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.credit-selector label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.credit-selector select {
+  padding: 11px 15px;
+  border: 1px solid #DADACD;
+  border-radius: 7px;
+  min-width: 260px;
+  outline: none;
+  font-size: 14px;
+  background: #FFFFFF;
+  color: #202020;
+}
+
+.credit-selector select:focus {
+  border-color: #59C749;
+  box-shadow: 0 0 0 2px rgba(89, 199, 73, 0.15);
+}
+
+.credit-profile {
+  background: #FFFFFF;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #E8E8DC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.credit-profile h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #202020;
+}
+
+.credit-profile p {
+  color: #666;
+  font-size: 13px;
+}
+
+.credit-score {
+  background: #EFF8E9;
+  padding: 18px 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 150px;
+}
+
+.credit-score span {
+  font-size: 13px;
+  color: #666;
+}
+
+.credit-score strong {
+  font-size: 34px;
+  color: #43A934;
+  margin: 7px 0;
+}
+
+.credit-score small {
+  font-weight: 600;
+  color: #328B28;
+}
+
+.credit-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.credit-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E8DC;
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 0 2px 8px rgba(50, 70, 40, 0.05);
+}
+
+.credit-card span {
+  font-size: 13px;
+  color: #666;
+}
+
+.credit-card h2 {
+  font-size: 21px;
+  color: #43A934;
+  margin-top: 13px;
+}
+
+.credit-analysis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.credit-analysis-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E8DC;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.credit-analysis-card h3 {
+  font-size: 18px;
+  margin-bottom: 22px;
+  color: #202020;
+}
+
+.credit-analysis-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0;
+  border-bottom: 1px solid #EEEEDF;
+  font-size: 14px;
+}
+
+.credit-analysis-row span {
+  color: #666;
+}
+
+.risk-low {
+  color: #328B28;
+}
+
+.risk-medium {
+  color: #A36B00;
+}
+
+.risk-high {
+  color: #BD3838;
+}
+
+.credit-disclaimer {
+  margin-top: 18px;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.repayment-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.repayment-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.repayment-table th,
+.repayment-table td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #EEEEDF;
+  text-align: left;
+  font-size: 13px;
+}
+
+.repayment-table th {
+  background: #F5F8EF;
+  color: #303D2C;
+}
+
+.repayment-table td {
+  color: #555;
+}
+
+.repayment-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.repayment-status.paid {
+  background: #E5F5E0;
+  color: #287A27;
+}
+
+.repayment-status.late {
+  background: #FFF3D9;
+  color: #A36B00;
+}
+
+.repayment-status.missed {
+  background: #FDE8E8;
+  color: #BD3838;
+}
+
+@media (max-width: 1000px) {
+  .credit-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .credit-analysis {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .credit-page {
+    padding: 15px;
+  }
+
+  .credit-selector,
+  .credit-profile {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .credit-selector select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .credit-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .credit-profile {
+    gap: 15px;
+  }
+
+  .credit-score {
+    width: 100%;
+  }
+
+  .credit-analysis-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
