@@ -1,21 +1,23 @@
-
 .sidebar {
   width: 240px;
   min-height: 100vh;
   background-color: #59C749;
-  color: #060606;
+  color: #FFFFFF;
   padding: 25px 20px;
   box-sizing: border-box;
+  flex-shrink: 0;
 }
 
 .sidebar h2 {
   margin-bottom: 40px;
   font-size: 25px;
+  color: #FFFFFF;
 }
 
 .sidebar ul {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
 .sidebar li {
@@ -23,10 +25,19 @@
   margin-bottom: 10px;
   cursor: pointer;
   border-radius: 8px;
+  color: #FFFFFF;
+  transition: background-color 0.2s ease;
 }
 
 .sidebar li:hover {
-  background-color: #A5E89A;
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+.sidebar li.active {
+  background-color: #FFFDF1;
+  color: #000000;
+  font-weight: bold;
 }
 
 .logout {
@@ -34,13 +45,13 @@
   padding: 14px 10px;
   cursor: pointer;
   border-radius: 8px;
+  color: #FFFFFF;
 }
 
 .logout:hover {
-  background-color: #A5E89A;
+  background-color: #FFFFFF;
+  color: #000000;
 }
-
-/* Mobile Responsive Sidebar */
 
 @media (max-width: 768px) {
   .sidebar {
@@ -71,5 +82,3 @@
     padding: 10px;
   }
 }
-
-

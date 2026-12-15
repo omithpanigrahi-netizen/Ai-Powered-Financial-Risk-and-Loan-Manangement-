@@ -1,12 +1,14 @@
-
 import React from "react";
 import "./Header.css";
 
-function Header() {
+function Header({ activePage = "Dashboard" }) {
+  const pageTitle =
+    activePage === "Dashboard" ? "Employee Dashboard" : activePage;
+
   return (
     <div className="top-header">
       <div className="header-title">
-        <h2>Employee Dashboard</h2>
+        <h2>{pageTitle}</h2>
       </div>
 
       <div className="header-actions">
@@ -16,8 +18,12 @@ function Header() {
           className="search-box"
         />
 
-        <button className="notification-btn">
-          🔔
+        <button
+          className="notification-btn"
+          aria-label="Notifications"
+          type="button"
+        >
+          Notifications
         </button>
 
         <div className="employee-profile">
