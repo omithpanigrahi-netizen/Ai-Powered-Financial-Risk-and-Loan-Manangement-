@@ -1,12 +1,13 @@
 import React from "react";
-import FinancialProfile from "./components/FinancialProfile/FinancialProfile";
+import Dashboard from "./components/Dashboard/Dashboard";
 
 function App() {
   return (
     <div>
-      <FinancialProfile />
+      <Dashboard />
     </div>
   );
 }
 
 export default App;
+
