@@ -1,0 +1,264 @@
+
+.risk-page {
+  padding: 25px;
+  background-color: #FFFDF1;
+  color: #000000;
+  min-height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.risk-heading {
+  margin-bottom: 25px;
+}
+
+.risk-heading h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+.risk-heading p,
+.risk-table-header p {
+  color: #000000;
+  font-size: 14px;
+}
+
+/* Summary Cards */
+.risk-summary {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(130px, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.risk-card {
+  background-color: #FFFFFF;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #000000;
+  border-left: 5px solid #59C749;
+}
+
+.risk-card p {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.risk-card h3 {
+  font-size: 27px;
+  color: #59C749;
+}
+
+.risk-card.medium,
+.risk-card.high,
+.risk-card.critical {
+  border-left-color: #59C749;
+}
+
+/* Table Section */
+.risk-table-section {
+  background-color: #FFFFFF;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+.risk-table-header {
+  margin-bottom: 20px;
+}
+
+.risk-table-header h3 {
+  font-size: 19px;
+  margin-bottom: 7px;
+  color: #000000;
+}
+
+/* Search and Filter */
+.risk-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.risk-controls input,
+.risk-controls select {
+  padding: 11px 13px;
+  border: 1px solid #000000;
+  border-radius: 7px;
+  background-color: #FFFDF1;
+  color: #000000;
+  font-size: 14px;
+  outline: none;
+}
+
+.risk-controls input {
+  flex: 1;
+}
+
+.risk-controls input:focus,
+.risk-controls select:focus {
+  border-color: #59C749;
+}
+
+/* Table */
+.risk-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.risk-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.risk-table th,
+.risk-table td {
+  padding: 15px 12px;
+  text-align: left;
+  border-bottom: 1px solid #000000;
+  font-size: 13px;
+}
+
+.risk-table th {
+  background-color: #59C749;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.risk-table td {
+  color: #000000;
+  background-color: #FFFFFF;
+}
+
+/* Risk Badges */
+.risk-badge {
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background-color: #FFFDF1;
+  color: #000000;
+  border: 1px solid #59C749;
+}
+
+.risk-badge.low,
+.risk-badge.medium,
+.risk-badge.high,
+.risk-badge.critical {
+  background-color: #FFFDF1;
+  color: #000000;
+}
+
+/* View Button */
+.risk-view-btn {
+  background-color: #59C749;
+  color: #FFFFFF;
+  border: 1px solid #59C749;
+  padding: 9px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.risk-view-btn:hover {
+  background-color: #FFFDF1;
+  color: #000000;
+}
+
+.risk-empty {
+  text-align: center !important;
+  padding: 25px !important;
+  color: #000000 !important;
+}
+
+/* Details Modal */
+.risk-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.risk-modal {
+  position: relative;
+  background-color: #FFFFFF;
+  color: #000000;
+  width: 100%;
+  max-width: 500px;
+  padding: 28px;
+  border-radius: 12px;
+  border: 1px solid #000000;
+}
+
+.risk-modal h3 {
+  margin-bottom: 22px;
+  color: #000000;
+  font-size: 21px;
+}
+
+.risk-close {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  background: none;
+  border: none;
+  font-size: 27px;
+  cursor: pointer;
+  color: #000000;
+}
+
+.risk-detail p {
+  margin-bottom: 13px;
+  font-size: 14px;
+  color: #000000;
+  line-height: 1.5;
+}
+
+.risk-note {
+  background-color: #FFFDF1;
+  border: 1px solid #59C749;
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 7px;
+  color: #000000;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .risk-summary {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .risk-page {
+    padding: 15px;
+  }
+
+  .risk-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .risk-controls {
+    flex-direction: column;
+  }
+
+  .risk-controls input,
+  .risk-controls select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .risk-summary {
+    grid-template-columns: 1fr;
+  }
+}
